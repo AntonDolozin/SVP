@@ -1,0 +1,13 @@
+Hodnota cisla a: -111.8380
+Hodnota cisla b: -19.6997
+Interval hodnot: <-18, -3>
+
+Matica A: 
+-15	-18	-5	
+-9	-16	-14	
+-14	-3	-7	
+
+Matica B: 
+574	493	299
+493	533	272
+299	272	254

@@ -1,0 +1,14 @@
+
+Sucet prvych 10 clenov: 0.00044
+
+Sucet prvych 50 clenov: 0.00204
+
+Sucet prvych 100 clenov: 0.00404
+
+Sucet prvych 1000 clenov: 0.04005
+
+Sucet prvych 10000 clenov: 0.4012
+
+Sucet prvych 100000 clenov: 4.122
+
+Sucet prvych 1000000 clenov: 54.81
